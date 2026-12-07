@@ -10,8 +10,8 @@ import hoodies from "@/assets/hoodies-collection.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Uniqo Mondo — Tee-shirts et hoodies personnalisés" },
-      { name: "description", content: "Découvrez les basiques, tee-shirts et hoodies personnalisés Uniqo Mondo." },
+      { title: "Uniqo Mondo — Acheter des vetements en ligne" },
+      { name: "description", content: "Découvrez notre collections de vetements pour femme et homme.Commandez en ligne chez uniqo mondo et profitez d'une livraison rapide." },
       { property: "og:title", content: "Uniqo Mondo — Tee-shirts et hoodies personnalisés" },
       { property: "og:description", content: "Découvrez nos collections et créez votre vêtement unique." },
       { property: "og:type", content: "website" },
@@ -40,7 +40,7 @@ function Index() {
       </section>
       <section className="flex flex-col items-center py-8 text-center">
         <img src={logo} alt="Logo Uniqo Mondo" width={768} height={768} className="h-48 w-48 object-contain sm:h-56 sm:w-56" />
-        <h1 className="sr-only">Uniqo Mondo</h1>
+        <h1 >Acheter des vetements en ligne</h1>
         <p className="mt-3 max-w-xl text-muted-foreground">{t.heroText}</p>
         <Button asChild size="lg" className="mt-5"><Link to="/personnaliser">{t.heroCta}</Link></Button>
       </section>
